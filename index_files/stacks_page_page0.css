@@ -12,7 +12,7 @@
             .imprint{font-size:calc(9rem/16) ;}@media only screen and (min-width:40em) {            .imprint{font-size:calc(10rem/16) ;line-height:1.50 }}@media only screen and (min-width:64em) {            .imprint{font-size:calc(10rem/16) ;line-height:1.50 }}
    h2,.h2, h3,.h3,  h5,.h5,      .myclass{font-size:calc(17rem/16) ;}@media only screen and (min-width:40em) {   h2,.h2, h3,.h3,  h5,.h5,      .myclass{font-size:calc(18rem/16) ;line-height:1.50 }}@media only screen and (min-width:64em) {   h2,.h2, h3,.h3,  h5,.h5,      .myclass{font-size:calc(18rem/16) ;line-height:1.50 }}
             .myclass{font-size:calc(21rem/16) ;}@media only screen and (min-width:40em) {            .myclass{font-size:calc(22rem/16) ;line-height:1.50 }}@media only screen and (min-width:64em) {            .myclass{font-size:calc(23rem/16) ;line-height:1.50 }}
-.sub-header{color:rgba(102, 102, 102, 1.00) ;}
+.sub-header{color:rgba(25, 25, 25, 1.00) ;}
 .close{color:rgba(255, 129, 0, 1.00) ;}
             .close{font-size:calc(25rem/16) ;font-weight:900 ;}@media only screen and (min-width:40em) {            .close{font-size:calc(35rem/16) ;line-height:1.50 }}@media only screen and (min-width:64em) {            .close{font-size:calc(50rem/16) ;line-height:1.50 }}
   h1,.h1, h2,.h2,         .myclass{font-size:calc(16rem/16) ;}@media only screen and (min-width:40em) {  h1,.h1, h2,.h2,         .myclass{font-size:calc(16rem/16) ;line-height:1.50 }}@media only screen and (min-width:64em) {  h1,.h1, h2,.h2,         .myclass{font-size:calc(16rem/16) ;line-height:1.50 }}
