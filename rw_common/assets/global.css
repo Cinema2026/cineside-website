@@ -1,0 +1,5 @@
+.title, .title * {
+  font-family: "Courier Prime", "Courier New", Courier, monospace !important;
+  letter-spacing: 0.04em;
+}
+.title { font-size: 2.2rem !important; }
